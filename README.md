@@ -26,12 +26,28 @@ DESIGN RESOURCES
 
 ## Install
 
-In a terminal Claude Code session:
+### In the Claude app (no terminal)
+
+1. On this page, click the green **Code** button, then **Download ZIP**.
+2. In the Claude app, open the plugins screen and upload the ZIP.
+3. Start a new session and ask for a design, for example "design a settings screen in SwiftUI".
+
+If your browser unzips the download, right-click the folder and choose **Compress** to turn it back into a ZIP.
+To get a newer version, download the ZIP and upload it again.
+
+### In the terminal
+
+Type `claude` to open Claude Code, then run these one at a time:
 
 ```
 /plugin marketplace add reteganluca12-stack/design-resources
+```
+
+```
 /plugin install design-resources@luca-design
 ```
+
+Start a new session so the skills load. To get a newer version later, run `/plugin marketplace update luca-design`.
 
 ## Grow it
 
