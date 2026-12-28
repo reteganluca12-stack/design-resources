@@ -1,0 +1,9 @@
+{
+  "name": "design-resources",
+  "version": "0.2.0",
+  "description": "A mind map of design knowledge. It covers SwiftUI and native Liquid Glass, web design, logo and icon design, and studies of Apple interfaces, 75+ websites and 60+ brands. It also holds color, type, layout and motion guidance, a final design review, and tools that render SVG and outline wordmarks.",
+  "author": {
+    "name": "Luca Retegan"
+  },
+  "keywords": ["design", "swiftui", "ios", "liquid-glass", "apple", "web", "landing-page", "logo", "icons", "branding", "typography", "color", "layout"]
+}

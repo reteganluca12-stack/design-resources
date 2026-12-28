@@ -1,0 +1,67 @@
+/* tokens.css — design-resources web tokens. Swap fonts + accent; keep the roles. */
+
+:root {
+  color-scheme: light dark;
+
+  /* Fonts (free defaults; see brand-identity-study for alternatives) */
+  --font-sans: "Inter", "Geist", -apple-system, system-ui, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
+  --font-serif: "Instrument Serif", "Newsreader", Georgia, serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+
+  /* Fluid type scale */
+  --text-xs: 0.75rem;                                    /* 12 */
+  --text-sm: 0.875rem;                                   /* 14 */
+  --text-base: 1rem;                                     /* 16 */
+  --text-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);    /* 17–20 subhead */
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);     /* 20–24 */
+  --text-2xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);       /* 24–32 */
+  --text-3xl: clamp(2rem, 1.5rem + 2vw, 2.75rem);        /* 32–44 h2 */
+  --text-4xl: clamp(2.5rem, 1.6rem + 3.6vw, 4rem);       /* 40–64 */
+  --text-display: clamp(2.5rem, 1.4rem + 5vw, 5.5rem);   /* 40–88 h1 */
+
+  /* Spacing (4px base) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px;
+  --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --space-16: 64px;
+  --space-20: 80px; --space-24: 96px; --space-32: 128px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section: clamp(64px, 10vw, 160px);
+
+  /* Radius & shadow */
+  --radius-s: 6px; --radius-m: 12px; --radius-l: 20px; --radius-pill: 999px;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / .04), 0 1px 1px rgb(0 0 0 / .03);
+  --shadow-2: 0 2px 4px rgb(0 0 0 / .04), 0 12px 32px -8px rgb(0 0 0 / .12);
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur-fast: 160ms; --dur-slow: 600ms;
+
+  /* Color roles — light (warm neutral, Anthropic/Notion-like) */
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-2: #f2f0eb;
+  --text: #161614;
+  --text-2: #5f5e5a;
+  --text-3: #8f8d87;
+  --border: rgb(22 22 20 / .10);
+  --accent: #2f5bff;
+  --accent-contrast: #ffffff;
+  --focus: #2f5bff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0e0d; --surface: #161615; --surface-2: #1e1e1c;
+    --text: #f2f1ed; --text-2: #a7a59f; --text-3: #75736e;
+    --border: rgb(255 255 255 / .09);
+    --accent: #5b7cff; --accent-contrast: #ffffff; --focus: #7d97ff;
+    --shadow-1: none; --shadow-2: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e0e0d; --surface: #161615; --surface-2: #1e1e1c;
+  --text: #f2f1ed; --text-2: #a7a59f; --text-3: #75736e;
+  --border: rgb(255 255 255 / .09);
+  --accent: #5b7cff; --accent-contrast: #ffffff; --focus: #7d97ff;
+  --shadow-1: none; --shadow-2: none;
+}

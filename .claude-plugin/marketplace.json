@@ -1,0 +1,13 @@
+{
+  "name": "luca-design",
+  "owner": {
+    "name": "Luca Retegan"
+  },
+  "plugins": [
+    {
+      "name": "design-resources",
+      "source": "./",
+      "description": "Apple-grade design mind map for SwiftUI: Swift, Liquid Glass, interface study, color, type, placement, symbols, motion, review."
+    }
+  ]
+}
